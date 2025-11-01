@@ -1,0 +1,183 @@
+body {
+  font-family: "Georgia", serif, sans-serif;
+  margin: 0;
+  background-color: FloralWhite;
+  color: #333;
+  line-height: 1.6;
+}
+.header {
+  background: linear-gradient(135deg, rgb(88, 170, 17), rgb(166, 132, 31));
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+.header h1 {
+  font-size: 3em;
+  margin-bottom: 10px;
+    font-weight: bold;
+    font-family:"Georgia", serif;
+    font-size: 3.5em;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color:orange;
+  padding: 10px 10px;
+  margin: 0;
+}
+.tagline {
+  color: yellow;
+  font-weight: bold;
+  font-size: larger;
+  font-style: italic;
+  text-align: left;
+  margin: 0;
+  text-decoration: underline;
+}
+.navlink {
+  display: flex; 
+  margin: 0;
+  padding: 0;
+}
+
+.navlink a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navlink a:hover {
+  text-decoration: underline;
+}
+.offer{
+  background: linear-gradient(90deg,  rgb(86, 204, 242),rgb(47, 128, 237));
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin: 0;
+  font-weight: bold;
+  border-top: 3px solid rgb(26, 115, 232);
+  border-bottom: 3px solid rgb(26, 115, 232);
+}
+.offer h2{
+  font-size: 1.8em;
+  margin-bottom: 8px;
+  letter-spacing: 1px;
+}
+.offer p{
+  font-size: 1.1em;
+  color: blue;
+  text-decoration: solid underline;
+}
+.navbar a {
+  color: white;
+  padding: 14px 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.navbar a:hover {
+  background-color: rgb(255, 153, 51);
+  border-radius: 6px;
+}
+.menu{
+  padding: 30px;
+  text-align: center;
+}
+.menu h2{
+  font-size: 2em;
+  margin-bottom: 15px;
+  color:rgb(51, 51, 51);
+  text-decoration: underline;
+}
+.menu table{
+  width: 80%;
+  margin: 0 auto;
+  border-collapse: collapse;
+  background: white;
+}
+.menu th, .menu td{
+  padding: 12px;
+  border: 1px solid rgb(221, 221, 221);
+}
+.menu th{
+  background: rgb(255, 204, 102);
+}
+.gallery {
+  text-align: center;
+  padding: 30px;
+}
+.gallery h2 {
+  margin-bottom: 20px;
+  font-size: 2em;
+}
+.images {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+figure {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 250px;
+  transition: transform 0.3s;
+}
+figure:hover {
+  transform: scale(1.05);
+}
+figure img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px 10px 0 0;
+}
+caption {
+  padding: 10px;
+  font-weight: bold;
+  background-color:rgb(247, 247, 247);
+  border-radius: 0 0 10px 10px;
+  font-size: 1.1em;
+}
+#order {
+  background-color: rgb(255, 248, 225);
+  padding: 40px;
+  text-align: center;
+}
+form {
+  display: inline-block;
+  text-align: left;
+  width: 300px;
+}
+label {
+  display: block;
+  margin-top: 10px;
+}
+input, select, textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid grey;
+  border-radius: 5px;
+}
+button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: orange;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+button:hover{
+  background-color:rgb(230, 126, 0);
+}
+footer{
+  background-color: red;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 20px;
+}
